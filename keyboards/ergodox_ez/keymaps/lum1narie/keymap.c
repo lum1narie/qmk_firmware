@@ -9,7 +9,7 @@
 
 #include "action_layer.h"
 #include "ergodox_ez.h"
-#include "keymap_jp.h"  // at quantum\keymap_extras
+#include "keymap_japanese.h"  // at quantum\keymap_extras
 #include "quantum.h"
 #include "shingeta.h"
 #include "wait.h"
@@ -50,7 +50,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                                                                   KC_LALT,
                                         LT(QGMS,KC_SPC), KC_ENT,  KC_LCTL,
             // right hand
-                JP_AMPR, JP_ASTR, JP_RPRN, JP_PLUS, JP_RBRC, JP_EXLM, JP_ZHTG,
+                JP_AMPR, JP_ASTR, JP_RPRN, JP_PLUS, JP_RBRC, JP_EXLM, JP_ZKHK,
                 JP_AT,   KC_Y,    KC_F,    KC_U,    KC_B,    JP_SCLN, XXXXXXX,
                          KC_I,    KC_A,    KC_E,    KC_O,    KC_H,    KC_BSPC,
                 KC_RGUI, KC_K,    KC_P,    KC_UP,   JP_COMM, JP_DOT,  KC_DEL,
@@ -95,8 +95,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                 JP_PERC,    KC_6,    KC_7,       KC_8,       KC_9,       KC_0,    _______,
                 JP_CIRC,    S(KC_Y), S(KC_F),    S(KC_U),    S(KC_B),    JP_COLN, _______,
                             S(KC_I), S(KC_A),    S(KC_E),    S(KC_O),    S(KC_H), S(KC_BSPC),
-                S(KC_RGUI), S(KC_K), S(KC_P),    S(KC_UP),   JP_LT,      JP_GT,   S(KC_DEL),
-                                     S(KC_LEFT), S(KC_DOWN), S(KC_RGHT), JP_DQT,  XXXXXXX,
+                S(KC_RGUI), S(KC_K), S(KC_P),    S(KC_UP),   S(JP_COMM),      S(JP_DOT),   S(KC_DEL),
+                                     S(KC_LEFT), S(KC_DOWN), S(KC_RGHT), S(JP_2),  XXXXXXX,
                 S(KC_PGUP), S(KC_END),
                 S(KC_RALT),
                 S(KC_RCTL), S(KC_ENT), _______
@@ -129,12 +129,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
             KC_TAB,   KC_Q,    KC_W,    KC_E,    KC_R,    KC_T,    JP_MINS,
             MO(LYRS), KC_A,    KC_S,    KC_D,    KC_F,    KC_G,
             KC_LSFT,  KC_Z,    KC_X,    KC_C,    KC_V,    KC_B,    KC_LGUI,
-            KC_LCTRL, JP_SLSH, JP_BSLS, JP_GRV,  LCA_T(XXXXXXX),
+            KC_LCTL, JP_SLSH, JP_BSLS, JP_GRV,  LCA_T(XXXXXXX),
                                                           KC_HOME, KC_PGDN,
                                                                    KC_LALT,
                                                   KC_SPC, KC_ENT,  KC_LCTL,
             // right hand
-                JP_RBRC, KC_6,    KC_7,    KC_8,    KC_9,    KC_0,    JP_ZHTG,
+                JP_RBRC, KC_6,    KC_7,    KC_8,    KC_9,    KC_0,    JP_ZKHK,
                 JP_QUOT, KC_Y,    KC_U,    KC_I,    KC_O,    KC_P,    KC_DEL,
                          KC_H,    KC_J,    KC_K,    KC_L,    JP_SCLN, KC_BSPC,
                 KC_RGUI, KC_N,    KC_M,    KC_UP,   JP_COMM, JP_DOT,  KC_RSFT,
@@ -178,7 +178,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                 JP_RCBR,    JP_CIRC, JP_AMPR,    JP_ASTR,    JP_LPRN,    JP_RPRN, _______,
                 JP_QUOT,    S(KC_Y), S(KC_U),    S(KC_I),    S(KC_O),    S(KC_P), S(KC_DEL),
                             S(KC_H), S(KC_J),    S(KC_K),    S(KC_L),    JP_COLN, S(KC_BSPC),
-                S(KC_RGUI), S(KC_N), S(KC_M),    S(KC_UP),   JP_LT,      JP_GT,   _______,
+                S(KC_RGUI), S(KC_N), S(KC_M),    S(KC_UP),   S(JP_COMM),      S(JP_DOT),   _______,
                                      S(KC_LEFT), S(KC_DOWN), S(KC_RGHT), JP_EQL,  XXXXXXX,
                 S(KC_PGUP), S(KC_END),
                 S(KC_RALT),
@@ -191,7 +191,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
             _______, SGTAKEY, SGTAKEY, SGTAKEY, SGTAKEY, SGTAKEY, LCTL(KC_J),
             OFFSGTA, SGTAKEY, SGTAKEY, SGTAKEY, SGTAKEY, SGTAKEY,
             _______, SGTAKEY, SGTAKEY, SGTAKEY, SGTAKEY, SGTAKEY, LCTL(KC_G),
-            _______, JP_GT,   XXXXXXX, XXXXXXX, _______,
+            _______, S(JP_DOT),   XXXXXXX, XXXXXXX, _______,
                                                          _______, _______,
                                                                   _______,
                                         LT(SGTS,KC_SPC), KC_ENT,  _______,
@@ -211,7 +211,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
             _______, SGKEYSF, SGKEYSF, SGKEYSF, SGKEYSF, SGKEYSF, LCTL(KC_J),
             OFFSGTA, SGKEYSF, SGKEYSF, SGKEYSF, SGKEYSF, SGKEYSF,
             _______, SGKEYSF, SGKEYSF, SGKEYSF, SGKEYSF, SGKEYSF, LCTL(KC_G),
-            _______, JP_GT,   XXXXXXX, XXXXXXX, _______,
+            _______, S(JP_DOT),   XXXXXXX, XXXXXXX, _______,
                                                          _______, _______,
                                                                   _______,
                                                 _______, KC_ENT,  _______,
@@ -253,7 +253,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
             KC_ESC,   KC_F1,   KC_F2,   KC_F3,   KC_F4,   KC_F5,   KC_F6,
             _______,  KC_BRID, KC_UP,   KC_BRIU, KC_PAUS, KC_VOLU, KC_PSCR,
             TG(MISC), KC_LEFT, KC_DOWN, KC_RGHT, KC_MPLY, KC_VOLD,
-            _______,  KC_BTN1, KC_MS_U, KC_BTN2, KC_MNXT, KC_MUTE, KC_SYSREQ,
+            _______,  KC_BTN1, KC_MS_U, KC_BTN2, KC_MNXT, KC_MUTE, KC_SYRQ,
             _______,  KC_MS_L, KC_MS_D, KC_MS_R, KC_MPRV,
                                                           _______, _______,
                                                                    _______,
@@ -262,7 +262,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                 KC_F7,   KC_F8,   KC_F9,   KC_F10,  KC_F11,  KC_F12,  KC_WAKE,
                 KC_INS,  KC_TAB,  KC_P7,   KC_P8,   KC_P9,   KC_PAST, _______,
                          KC_PSLS, KC_P4,   KC_P5,   KC_P6,   KC_PMNS, _______,
-                KC_CAPS, KC_NLCK, KC_P1,   KC_P2,   KC_P3,   KC_PPLS, KC_RSFT,
+                KC_CAPS, KC_NUM, KC_P1,   KC_P2,   KC_P3,   KC_PPLS, KC_RSFT,
                                   KC_P0,   KC_PDOT, XXXXXXX, KC_PENT, _______,
                 _______, _______,
                 _______,
@@ -271,7 +271,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 
     [LYRS] = LAYOUT_ergodox(
         // left hand
-        RESET,   XXXXXXX,  XXXXXXX,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
+        QK_BOOT,   XXXXXXX,  XXXXXXX,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
         XXXXXXX, DF(QGML), DF(QWER), XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
         _______, ONSGTA,   TG(MISC), XXXXXXX, XXXXXXX, XXXXXXX,
         XXXXXXX, XXXXXXX,  XXXXXXX,  XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX,
@@ -328,7 +328,7 @@ void send_layer(void) {
 /**
  * @brief 5 times ESC to reset keyboard or just send ESC
  */
-void esc_reset(qk_tap_dance_state_t *state, void *user_data) {
+void esc_reset(tap_dance_state_t *state, void *user_data) {
   if (state->count >= 5) {
     reset_keyboard();
   } else {
@@ -344,7 +344,7 @@ void esc_reset(qk_tap_dance_state_t *state, void *user_data) {
 /**
  * @brief single tap will enable layer SGTA and more taps will enable layer MISC
  */
-void tgl_sgta_misc(qk_tap_dance_state_t *state, void *user_data) {
+void tgl_sgta_misc(tap_dance_state_t *state, void *user_data) {
   if (state->count >= 2) {
     layer_on(MISC);
   } else {
@@ -354,7 +354,7 @@ void tgl_sgta_misc(qk_tap_dance_state_t *state, void *user_data) {
 }
 
 // Tap Dance Definitions
-qk_tap_dance_action_t tap_dance_actions[] = {
+tap_dance_action_t tap_dance_actions[] = {
     [TD_ESCRST] = ACTION_TAP_DANCE_FN(esc_reset),
     [TD_MODES] = ACTION_TAP_DANCE_FN(tgl_sgta_misc),
 };
