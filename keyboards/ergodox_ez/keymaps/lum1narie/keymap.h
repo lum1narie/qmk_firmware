@@ -10,6 +10,8 @@
 
 #include "quantum.h"
 
+#include "keymap_japanese.h"
+
 
 // keyboard setting for QMK implement
 // ========================================
@@ -73,6 +75,8 @@ enum layer_id {
 enum tap_dance_id {
     TD_ESCRST = 0, TD_MODES
 };
+
+extern tap_dance_action_t tap_dance_actions[2];
 
 enum custom_keycodes {
     CS_SGKEY = SAFE_RANGE,
