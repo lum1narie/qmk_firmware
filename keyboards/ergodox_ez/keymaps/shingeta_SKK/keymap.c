@@ -2,7 +2,7 @@
 #include "version.h"
 #include "ergodox_ez.h"
 #include "shingeta.h"
-#include "keymap_jp.h"
+#include "keymap_japanese.h"
 
 #include "quantum.h"
 
@@ -100,7 +100,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   KC_TRNS,   KC_EXLM, KC_AT,   KC_LCBR, KC_RCBR, KC_PIPE, KC_TRNS,
   KC_TRNS,   KC_HASH, KC_DLR,  KC_LPRN, KC_RPRN, KC_GRV,
   KC_TRNS,   KC_PERC, KC_CIRC, KC_LBRC, KC_RBRC, KC_TILD, KC_TRNS,
-  EPRM,      RESET,   KC_TRNS, KC_TRNS, KC_TRNS,
+  EPRM,      QK_BOOT, KC_TRNS, KC_TRNS, KC_TRNS,
                                                  RGB_MOD, KC_TRNS,
                                                           KC_TRNS,
                                         RGB_VAD, RGB_VAI, KC_TRNS,
@@ -162,7 +162,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, CS_SGKEY, CS_SGKEY, CS_SGKEY, CS_SGKEY, CS_SGKEY, KC_TRNS,
         KC_TRNS, CS_SGKEY, CS_SGKEY, CS_SGKEY, CS_SGKEY, CS_SGKEY,
         KC_TRNS, CS_SGKEY, CS_SGKEY, CS_SGKEY, CS_SGKEY, CS_SGKEY, LCTL(KC_G),
-        KC_TRNS, JP_GT,    KC_NO,    KC_NO,    KC_TRNS,
+        KC_TRNS, JP_RABK,  KC_NO,    KC_NO,    KC_TRNS,
                                                           KC_TRNS, KC_TRNS,
                                                                    KC_TRNS,
                                           LT(SGTS,KC_SPC), KC_ENT, KC_TRNS,
@@ -182,7 +182,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS, CS_SGKEY_S, CS_SGKEY_S, CS_SGKEY_S, CS_SGKEY_S, CS_SGKEY_S, LCTL(KC_J),
         KC_TRNS, CS_SGKEY_S, CS_SGKEY_S, CS_SGKEY_S, CS_SGKEY_S, CS_SGKEY_S,
         KC_TRNS, CS_SGKEY_S, CS_SGKEY_S, CS_SGKEY_S, CS_SGKEY_S, CS_SGKEY_S, LCTL(KC_G),
-        KC_TRNS, JP_GT,      KC_NO,      KC_NO,      KC_TRNS,
+        KC_TRNS, JP_RABK,    KC_NO,      KC_NO,      KC_TRNS,
                                                                     KC_TRNS, KC_TRNS,
                                                                              KC_TRNS,
                                                             KC_TRNS, KC_ENT, KC_TRNS,
